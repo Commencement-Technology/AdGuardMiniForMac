@@ -42,7 +42,7 @@
     "mobx-react-lite": "^3.4.3",
     "preact": "^10.15.1",
     "qs": "^6.11.2",
-    "uuid": "^9.0.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@adg/proto-generator": "^1.7.1",

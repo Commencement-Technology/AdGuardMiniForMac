@@ -41,7 +41,7 @@
     "mobx": "^6.9.0",
     "mobx-react-lite": "^3.4.3",
     "preact": "^10.15.1",
-    "qs": "^6.11.2",
+    "qs": "^6.15.2",
     "uuid": "^9.0.0"
   },
   "devDependencies": {
